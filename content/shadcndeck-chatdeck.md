@@ -30,7 +30,7 @@ ChatDeck is a free, open-source SaaS landing page template built for founders an
 
 - **9 Pre-built Sections** — Hero, features, video, pricing, testimonials, FAQ, team, nav, and social proof bar.
 - **Shadcn UI + Radix** — Accessible components out of the box, no a11y patches needed later.
-- **TypeScript Throughout** — Fully typed, no `any` shortcuts.
+- **TypeScript Throughout** — Fully typed, no `any` shortcuts. 
 - **Motion Animations** — Smooth, performant animations with no CSS keyframes to manage.
 - **Pricing Toggle** — Monthly/yearly switch with animated plan cards.
 - **One-Click Vercel Deploy** — Fork, connect, deploy.
